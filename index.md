@@ -16,13 +16,6 @@ I am a postgraduate student at University of Macau. This portfolio collects my c
 - sugEx 09: [cisc7204-sugex09-MC651943](./cisc7204-sugex09-MC651943)
 - sugEx 10: [cisc7204-sugex10-MC651943](./cisc7204-sugex10-MC651943)
 
-## Pair Assignments
-### Assignment 01 (Pair work with LIU YANGSHAN, MC649554)
-- [CISC7204-Assgn01-MC651943-PreliminaryProjectProposal](./CISC7204-Assgn01-MC651943-PreliminaryProjectProposal)
-
-### Assignment 02 (Pair work with LIU YANGSHAN, MC649554)
-- [CISC7204-Assgn02-Pair01-RevisedProjectProposal](./CISC7204-Assgn02-Pair01-RevisedProjectProposal)
-
 ## Term Project
 Main semester project repository:
 [https://github.com/MC65194-LENG/data-science-project](https://github.com/MC65194-LENG/data-science-project)
