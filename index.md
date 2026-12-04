@@ -18,7 +18,7 @@ I am a postgraduate student at University of Macau. This portfolio collects my c
 
 ## Pair Assignments
 ### Assignment 01 (Pair work with LIU YANGSHAN, MC649554)
-- [CISC7204-Assgn01-MC651943-PreliminaryProjectProposal](./CISC7204-Assgn01-MC651943-PreliminaryProjectProposal)
+- [CISC7204-Assgn01-MC651943-PreliminaryProjectProposal ](./CISC7204-Assgn01-MC651943-PreliminaryProjectProposal )
 
 ### Assignment 02 (Pair work with LIU YANGSHAN, MC649554)
 - [CISC7204-Assgn02-Pair01-RevisedProjectProposal](./CISC7204-Assgn02-Pair01-RevisedProjectProposal)
